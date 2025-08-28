@@ -1,0 +1,162 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat&display=swap');
+#logo h1{
+font-size: 72px;
+font-family: cursive;
+font-weight: normal;
+margine: 0;
+}
+#soustitre{
+font-size: 40px;
+}
+li a{
+text-decoration: none;
+color: rgb(255, 255, 255);
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    border: 20px solid rgb(0, 0, 0);
+    background-color: black;
+    overflow: hidden; 
+    padding: 0;
+    margin: 0;
+    justify-content: flex-start;
+    
+
+   
+}
+nav li{
+     border-left:1px solid rgb(0, 0, 0) ;
+     border-right: 1px solid #000000; 
+     padding: 5px 10px;
+     margin-right: 20px;
+     font-weight: bold;
+
+}
+
+body{
+margin: 0;
+padding: 0;
+color: #616161;
+}
+header{
+    background-color: rgb(7, 167, 2);
+    color: white;
+    width: 2000px;
+   
+   
+
+}
+.centrer{
+width: 1400px;
+margin-right: auto;
+margin-left: auto;
+
+
+
+}
+#illustration-haut{
+    height: 400px;
+    background-color: rgba(1, 48, 1, 0.281);
+    text-align: center;
+    padding: 20px 0;
+    width: 1400px;
+
+}
+.to{
+    height: 400px;
+    width: 1350px;
+}
+nav a:hover
+{
+color: rgb(255, 0, 0);
+}
+
+
+
+#boites1{
+    display: flex;
+   /* justify-items: center;*/
+    justify-content: space-evenly;
+    height: 400px;
+
+}
+#ko{
+height: 170px;
+display: block;
+}
+.boite{
+    width: 300px;
+}
+#go{
+    display: block;
+    width: 180px;
+    height: 50px;
+    background-color: green;
+    font-size: medium;
+}
+.yi{
+    text-align: center;
+    font-size: larger;
+    height: 100px;
+}
+#details{
+    height: 650px;
+    width: 2000px;
+    background-color: rgba(243, 243, 243, 0.26);
+   
+}
+#boites2{
+    display: flex;
+
+}
+#pi{
+    height: 80px;
+    width: 100px;
+  
+}
+#we{
+    list-style: none;
+}
+#u{
+    padding-bottom: 40px;
+
+}
+#details-col1{
+    width: 450px;
+  
+}
+#details-col2{
+    width: 450px;
+}
+#details-droite{
+  width: 700px;
+}
+strong{
+    display: block;
+}
+#km{
+    list-style: none;
+}
+#no{
+    height: 200px;
+    width: 750px;
+}
+#jo{
+    display: block;
+    width: 260px;
+    height: 40px;
+    background-color: green;
+}
+#details-centre{
+   justify-items: center;
+}
+#bas-de-page{
+    height: 250px;
+    background-color: #000000;
+}
+#bas-de-page-centre{
+    text-align: center;
+    padding: 70px;
+}
